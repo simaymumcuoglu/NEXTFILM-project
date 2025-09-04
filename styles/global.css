@@ -1,0 +1,22 @@
+body{
+    background-color: #000000cc;
+    font-size: 16px;
+    font-family: "Inert", sans-serif;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr min(1440px, 94%) 1fr;
+    grid-template-rows: 96px auto 72px;
+  }
+  /*containerımız grid olcak, sayfamı 3 e ayırıyorum 1fr 1fr ile sağdan soldan üçe ayırıyorum. maksimum 1440px olck ama 94 de olabilir. headeer 96px*/
+  
+  .container > * {
+    grid-column: 2;
+  }
+  /*containerın içindeki her şeyi grid-column 2 ile 2.kolona alıyorum*/
+  
+  .container > .fluid {
+    grid-column: 1 / -1;
+  }
+  /*fluid aradan boşluk kaldırıyor*/
